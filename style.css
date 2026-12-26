@@ -1,0 +1,39 @@
+/* No outside font, script or picture: the pages ask nothing of anyone but their own host. */
+:root {
+  color-scheme: light dark;
+  --paper: light-dark(#fffdf9, #101925);
+  --ink: light-dark(#243345, #f1e9d8);
+  --quiet: light-dark(#535a63, #bdc6d3);
+  --link: light-dark(#823840, #f0af9b);
+  --line: light-dark(#e2d8c6, #2c3d52);
+  --title: Didot, "Bodoni 72", "Playfair Display", Georgia, serif;
+}
+:root[data-theme="light"] { color-scheme: light; }
+:root[data-theme="dark"] { color-scheme: dark; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 17px/1.6 -apple-system, "Avenir Next", "Segoe UI", system-ui, sans-serif; }
+a { color: var(--link); text-underline-offset: 3px; }
+:focus-visible { outline: 3px solid #d1ad6e; outline-offset: 3px; border-radius: 4px; }
+header { background: #4c0f1b; color: #f5e8cc; }
+header a { color: #f5e8cc; }
+.in { max-width: 760px; margin: 0 auto; padding: 0 22px; }
+nav { display: flex; flex-wrap: wrap; gap: 4px 22px; padding-top: 14px; font-size: 16px; }
+nav a { padding: 10px 0; text-decoration: none; }
+nav a[aria-current] { text-decoration: underline; text-decoration-color: #d1ad6e; text-decoration-thickness: 2px; }
+nav a:last-child { margin-left: auto; }
+.cover { display: flex; align-items: center; gap: 26px; padding-top: 26px; padding-bottom: 38px; }
+.cover img { width: 132px; height: 132px; border-radius: 28px; flex: none; }
+h1 { font: 400 clamp(32px, 6vw, 46px)/1.1 var(--title); margin: 0 0 10px; }
+.cover p { margin: 0; }
+main { padding-top: 14px; padding-bottom: 50px; }
+h2 { font: 400 27px/1.2 var(--title); margin: 38px 0 8px; }
+p, ul, ol { margin: 0 0 14px; }
+li { margin-bottom: 6px; }
+details { border-top: 1px solid var(--line); }
+details:last-of-type { border-bottom: 1px solid var(--line); }
+summary { cursor: pointer; padding: 14px 0; font-weight: 600; }
+details > :last-child { margin-bottom: 18px; }
+.mail { font-size: 20px; font-weight: 600; overflow-wrap: anywhere; }
+footer { border-top: 1px solid var(--line); color: var(--quiet); font-size: 15px; }
+footer p { padding: 18px 0 30px; margin: 0; }
+@media (max-width: 520px) { .cover { align-items: flex-start; gap: 18px; } .cover img { width: 84px; height: 84px; border-radius: 19px; } }
