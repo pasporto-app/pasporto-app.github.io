@@ -7,19 +7,22 @@
 <meta name="description" content="Pasporto puts your travel photos in a passport. Pasporto range vos photos de voyage dans un passeport.">
 <script>
 // Each visitor's first language that the site speaks, English otherwise. A new language is added here and below.
-const spoken = ["fr", "en"];
+const spoken = ["fr", "en", "es", "pt", "it"];
 const wanted = (navigator.languages || [navigator.language]).map(name => name.slice(0, 2).toLowerCase());
 location.replace("/" + (wanted.find(name => spoken.includes(name)) || "en") + "/");
 </script>
 <link rel="alternate" hreflang="fr" href="https://pasporto-app.github.io/fr/">
 <link rel="alternate" hreflang="en" href="https://pasporto-app.github.io/en/">
+<link rel="alternate" hreflang="es" href="https://pasporto-app.github.io/es/">
+<link rel="alternate" hreflang="pt-BR" href="https://pasporto-app.github.io/pt/">
+<link rel="alternate" hreflang="it" href="https://pasporto-app.github.io/it/">
 <link rel="alternate" hreflang="x-default" href="https://pasporto-app.github.io/">
 <link rel="icon" href="/favicon.png">
 <link rel="stylesheet" href="/style.css">
 </head>
 <body>
 <header>
-<div class="in cover"><img src="/icon.jpg" alt=""><div><h1>Pasporto</h1><p><a href="/fr/" lang="fr">Français</a> · <a href="/en/">English</a></p></div></div>
+<div class="in cover"><img src="/icon.jpg" alt=""><div><h1>Pasporto</h1><p><a href="/fr/" lang="fr">Français</a> · <a href="/en/" lang="en">English</a> · <a href="/es/" lang="es">Español</a> · <a href="/pt/" lang="pt-BR">Português</a> · <a href="/it/" lang="it">Italiano</a></p></div></div>
 </header>
 </body>
 </html>

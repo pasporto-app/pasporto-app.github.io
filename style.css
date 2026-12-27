@@ -20,7 +20,8 @@ header a { color: #f5e8cc; }
 nav { display: flex; flex-wrap: wrap; gap: 4px 22px; padding-top: 14px; font-size: 16px; }
 nav a { padding: 10px 0; text-decoration: none; }
 nav a[aria-current] { text-decoration: underline; text-decoration-color: #d1ad6e; text-decoration-thickness: 2px; }
-nav a:last-child { margin-left: auto; }
+nav .langs { display: flex; flex-wrap: wrap; gap: 0 16px; margin-left: auto; }
+@media (max-width: 640px) { nav .langs { margin-left: 0; } }
 .cover { display: flex; align-items: center; gap: 26px; padding-top: 26px; padding-bottom: 38px; }
 .cover img { width: 132px; height: 132px; border-radius: 28px; flex: none; }
 h1 { font: 400 clamp(32px, 6vw, 46px)/1.1 var(--title); margin: 0 0 10px; }
